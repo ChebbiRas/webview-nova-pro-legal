@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - WebView Nova Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.65;
+            color: #FFFFFF;
+            background: #000000;
+            min-height: 100vh;
+        }
+
+        .header {
+            background: #000000;
+            padding: 24px 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .back-btn {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 500;
+            padding: 8px 16px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: all 0.2s;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .header-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #FFFFFF;
+            letter-spacing: -0.4px;
+        }
+
+        .header-spacer {
+            width: 80px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .intro-card {
+            background: #000000;
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 32px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .logo-image {
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 20px;
+            display: block;
+            border-radius: 20px;
+        }
+
+        .page-title {
+            font-size: 2.2em;
+            margin-bottom: 12px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: #FFFFFF;
+        }
+
+        .page-subtitle {
+            font-size: 1.05em;
+            color: rgba(255, 255, 255, 0.6);
+            font-weight: 500;
+        }
+
+        .pro-badge {
+            display: inline-block;
+            background: #F59E0B;
+            color: #FFFFFF;
+            font-size: 0.7em;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 5px;
+            margin-left: 6px;
+            vertical-align: middle;
+            letter-spacing: 0.5px;
+        }
+
+        .last-updated {
+            background: #000000;
+            padding: 16px 20px;
+            border-radius: 12px;
+            margin-bottom: 28px;
+            font-size: 0.95em;
+            color: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .last-updated strong {
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+
+        .section {
+            background: #000000;
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .section h2 {
+            color: #FFFFFF;
+            font-size: 1.4em;
+            margin-bottom: 16px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        .section p {
+            margin-bottom: 14px;
+            font-size: 1em;
+            color: rgba(255, 255, 255, 0.75);
+            font-weight: 400;
+            line-height: 1.65;
+        }
+
+        .section ul {
+            margin-left: 20px;
+            margin-bottom: 14px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 1em;
+            padding-left: 4px;
+        }
+
+        .section a {
+            color: #FFFFFF;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 2px;
+            transition: opacity 0.2s;
+        }
+
+        .section a:hover {
+            opacity: 0.7;
+        }
+
+        .footer {
+            background: #000000;
+            border-radius: 14px;
+            padding: 28px 24px;
+            text-align: center;
+            margin-top: 32px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .footer p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .footer a:hover {
+            color: #FFFFFF;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Tablet styles (768px - 1024px) */
+        @media (max-width: 1024px) {
+            .logo-image {
+                width: 120px;
+                height: 120px;
+            }
+
+            .container {
+                padding: 35px 24px;
+            }
+
+            .section {
+                padding: 22px;
+            }
+        }
+
+        /* Mobile phone styles (< 768px) */
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+
+            .header {
+                padding: 18px 14px;
+            }
+
+            .header-title {
+                font-size: 1.1em;
+            }
+
+            .back-btn {
+                font-size: 0.9em;
+                padding: 7px 11px;
+            }
+
+            .header-spacer {
+                width: 50px;
+            }
+
+            .container {
+                padding: 28px 14px;
+            }
+
+            .logo-image {
+                width: 100px;
+                height: 100px;
+                margin-bottom: 16px;
+            }
+
+            .intro-card {
+                padding: 20px;
+            }
+
+            .page-title {
+                font-size: 1.75em;
+            }
+
+            .page-subtitle {
+                font-size: 1em;
+            }
+
+            .last-updated {
+                padding: 14px 18px;
+                font-size: 0.9em;
+            }
+
+            .section {
+                padding: 20px;
+                margin-bottom: 16px;
+            }
+
+            .section h2 {
+                font-size: 1.25em;
+                margin-bottom: 14px;
+            }
+
+            .section p {
+                font-size: 0.95em;
+                margin-bottom: 12px;
+            }
+
+            .section li {
+                font-size: 0.95em;
+            }
+
+            .footer {
+                padding: 24px 20px;
+            }
+
+            .footer p {
+                font-size: 0.85em;
+            }
+        }
+
+        /* Small mobile phones (< 480px) */
+        @media (max-width: 480px) {
+            body {
+                padding: 8px;
+            }
+
+            .header {
+                padding: 16px 12px;
+            }
+
+            .header-title {
+                font-size: 1em;
+            }
+
+            .back-btn {
+                font-size: 0.85em;
+                padding: 6px 10px;
+            }
+
+            .container {
+                padding: 24px 12px;
+            }
+
+            .logo-image {
+                width: 80px;
+                height: 80px;
+            }
+
+            .intro-card {
+                padding: 18px;
+            }
+
+            .page-title {
+                font-size: 1.5em;
+            }
+
+            .section {
+                padding: 18px;
+            }
+
+            .section h2 {
+                font-size: 1.15em;
+            }
+
+            .section p,
+            .section li {
+                font-size: 0.9em;
+            }
+
+            .footer {
+                padding: 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1 class="header-title">Terms of Service</h1>
+            <div class="header-spacer"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="intro-card">
+            <img src="Webview_Nova_Logo_Pro.png" alt="WebView Nova Pro Logo" class="logo-image">
+            <h1 class="page-title">Terms of Service</h1>
+            <p class="page-subtitle">WebView Nova<span class="pro-badge">PRO</span></p>
+        </div>
+
+        <div class="last-updated">
+            <strong>Last Updated:</strong> December 2025
+        </div>
+
+        <div class="section">
+            <h2>1. Acceptance of Terms</h2>
+            <p>By downloading, installing, or using WebView Nova Pro ("the App"), you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use the App.</p>
+        </div>
+
+        <div class="section">
+            <h2>2. License Grant</h2>
+            <p>WebView Nova Pro grants you a personal, non-exclusive, non-transferable license to use the application on your devices, subject to these Terms. This license includes access to all Pro features including:</p>
+            <ul>
+                <li>143 layout configurations for 1-12 URLs</li>
+                <li>Remote Control System (Master-Slave architecture)</li>
+                <li>Dev Dashboard with CSS/JS injection capabilities</li>
+                <li>Profile management system</li>
+                <li>HTTP support for local development servers</li>
+                <li>Ad-free experience</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>3. User Responsibilities</h2>
+            <p>As a user of WebView Nova Pro, you are responsible for:</p>
+            <ul>
+                <li>Maintaining the security of your device and network</li>
+                <li>All content you access through the App</li>
+                <li>Complying with the terms of service of websites you visit</li>
+                <li>Ensuring your use complies with all applicable local, state, national, and international laws and regulations</li>
+                <li>Using the App, including developer features, only for lawful purposes</li>
+                <li>Any CSS or JavaScript code you inject into websites</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>4. Developer Features Usage</h2>
+            <p>WebView Nova Pro includes advanced developer features. By using these features, you agree to:</p>
+            <ul>
+                <li><strong>Dev Dashboard:</strong> Use CSS/JS injection responsibly and only on websites where you have authorization to modify content</li>
+                <li><strong>Remote Control:</strong> Only connect to devices you own or have explicit permission to control</li>
+                <li><strong>HTTP Support:</strong> Use HTTP connections only for legitimate local development purposes</li>
+                <li>Not use these features to circumvent security measures on websites</li>
+                <li>Not use these features to access or modify content without authorization</li>
+                <li>Accept full responsibility for any code you inject or execute</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>5. Prohibited Uses</h2>
+            <p>You agree NOT to use WebView Nova Pro to:</p>
+            <ul>
+                <li>Access, download, or distribute illegal or unauthorized content</li>
+                <li>Violate any intellectual property rights, including copyrights, trademarks, or patents</li>
+                <li>Distribute malware, viruses, or any harmful code</li>
+                <li>Engage in fraudulent, deceptive, or misleading activities</li>
+                <li>Harass, abuse, threaten, or harm others</li>
+                <li>Attempt to bypass any security features or access restrictions on websites</li>
+                <li>Use the Dev Dashboard to steal data, credentials, or personal information</li>
+                <li>Use the Remote Control feature to control devices without authorization</li>
+                <li>Reverse engineer, decompile, or disassemble the App</li>
+                <li>Use automated systems to interfere with websites or services</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>6. Intellectual Property</h2>
+            <p>WebView Nova Pro and its original content, features, and functionality are owned by the developer and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws. The Pro features, including the Remote Control System and Dev Dashboard, are proprietary technologies.</p>
+        </div>
+
+        <div class="section">
+            <h2>7. Third-Party Content</h2>
+            <p>The App allows you to access third-party websites and content. We:</p>
+            <ul>
+                <li>Are not responsible for the content, privacy policies, or practices of any third-party websites</li>
+                <li>Do not endorse or make any representations about third-party content</li>
+                <li>Are not liable for any damages arising from your use of third-party websites</li>
+                <li>Are not responsible for how you modify or interact with third-party content using our developer features</li>
+            </ul>
+            <p>Your interactions with third-party websites are solely between you and that third party.</p>
+        </div>
+
+        <div class="section">
+            <h2>8. Network Features</h2>
+            <p>The Remote Control and Dev Dashboard features operate over your local network. You acknowledge that:</p>
+            <ul>
+                <li>These features require network access and expose local server endpoints</li>
+                <li>You are responsible for securing your network environment</li>
+                <li>Other devices on your network may be able to access the Dev Dashboard when active</li>
+                <li>We are not responsible for unauthorized access resulting from insecure network configurations</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>9. Disclaimer of Warranties</h2>
+            <p>WebView Nova Pro is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind, either express or implied, including but not limited to:</p>
+            <ul>
+                <li>Warranties of merchantability, fitness for a particular purpose, or non-infringement</li>
+                <li>Warranties that the App will be uninterrupted, error-free, or secure</li>
+                <li>Warranties regarding the accuracy, reliability, or completeness of content</li>
+                <li>Warranties that injected CSS/JS will function as expected on all websites</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>10. Limitation of Liability</h2>
+            <p>To the maximum extent permitted by applicable law, WebView Nova Pro and its developers shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to:</p>
+            <ul>
+                <li>Loss of profits, data, or use</li>
+                <li>Business interruption</li>
+                <li>Personal injury or property damage</li>
+                <li>Any damages arising from your use or inability to use the App</li>
+                <li>Any damages resulting from CSS/JS injections or Remote Control operations</li>
+                <li>Any damages from unauthorized network access</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>11. Indemnification</h2>
+            <p>You agree to indemnify, defend, and hold harmless WebView Nova Pro and its developers from any claims, damages, liabilities, costs, and expenses (including legal fees) arising from:</p>
+            <ul>
+                <li>Your use of the App and its features</li>
+                <li>Your violation of these Terms</li>
+                <li>Your violation of any rights of another party</li>
+                <li>Any code you inject or execute using the Dev Dashboard</li>
+                <li>Your use of the Remote Control feature</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>12. Modifications to the App</h2>
+            <p>We reserve the right to modify, suspend, or discontinue the App (or any part thereof) at any time, with or without notice, for any reason. We shall not be liable to you or any third party for any modification, suspension, or discontinuation of the App.</p>
+        </div>
+
+        <div class="section">
+            <h2>13. Changes to Terms</h2>
+            <p>We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting to this page. Your continued use of the App after changes are posted constitutes your acceptance of the modified Terms.</p>
+        </div>
+
+        <div class="section">
+            <h2>14. Termination</h2>
+            <p>We may terminate or suspend your access to the App immediately, without prior notice or liability, for any reason, including if you breach these Terms. Upon termination, your right to use the App will immediately cease.</p>
+        </div>
+
+        <div class="section">
+            <h2>15. Governing Law</h2>
+            <p>These Terms shall be governed by and construed in accordance with the laws of your jurisdiction, without regard to conflict of law provisions.</p>
+        </div>
+
+        <div class="section">
+            <h2>16. Severability</h2>
+            <p>If any provision of these Terms is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary, and the remaining provisions shall remain in full force and effect.</p>
+        </div>
+
+        <div class="section">
+            <h2>17. Contact Us</h2>
+            <p>If you have any questions, concerns, or disputes regarding these Terms of Service, please contact us at:</p>
+            <p><a href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a></p>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 WebView Nova Pro. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <span style="color: rgba(255, 255, 255, 0.3);">|</span>
+                <a href="index.html">Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - WebView Nova Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.65;
+            color: #FFFFFF;
+            background: #000000;
+            min-height: 100vh;
+        }
+
+        .header {
+            background: #000000;
+            padding: 24px 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .back-btn {
+            color: #FFFFFF;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 500;
+            padding: 8px 16px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: all 0.2s;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.12);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .header-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #FFFFFF;
+            letter-spacing: -0.4px;
+        }
+
+        .header-spacer {
+            width: 80px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .intro-card {
+            background: #000000;
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 32px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .logo-image {
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 20px;
+            display: block;
+            border-radius: 20px;
+        }
+
+        .page-title {
+            font-size: 2.2em;
+            margin-bottom: 12px;
+            font-weight: 700;
+            letter-spacing: -1px;
+            color: #FFFFFF;
+        }
+
+        .page-subtitle {
+            font-size: 1.05em;
+            color: rgba(255, 255, 255, 0.6);
+            font-weight: 500;
+        }
+
+        .pro-badge {
+            display: inline-block;
+            background: #F59E0B;
+            color: #FFFFFF;
+            font-size: 0.7em;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 5px;
+            margin-left: 6px;
+            vertical-align: middle;
+            letter-spacing: 0.5px;
+        }
+
+        .last-updated {
+            background: #000000;
+            padding: 16px 20px;
+            border-radius: 12px;
+            margin-bottom: 28px;
+            font-size: 0.95em;
+            color: rgba(255, 255, 255, 0.7);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .last-updated strong {
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+
+        .section {
+            background: #000000;
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .section h2 {
+            color: #FFFFFF;
+            font-size: 1.4em;
+            margin-bottom: 16px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        .section p {
+            margin-bottom: 14px;
+            font-size: 1em;
+            color: rgba(255, 255, 255, 0.75);
+            font-weight: 400;
+            line-height: 1.65;
+        }
+
+        .section ul {
+            margin-left: 20px;
+            margin-bottom: 14px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 1em;
+            padding-left: 4px;
+        }
+
+        .section a {
+            color: #FFFFFF;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 2px;
+            transition: opacity 0.2s;
+        }
+
+        .section a:hover {
+            opacity: 0.7;
+        }
+
+        .footer {
+            background: #000000;
+            border-radius: 14px;
+            padding: 28px 24px;
+            text-align: center;
+            margin-top: 32px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .footer p {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.7);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .footer a:hover {
+            color: #FFFFFF;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* Tablet styles (768px - 1024px) */
+        @media (max-width: 1024px) {
+            .logo-image {
+                width: 120px;
+                height: 120px;
+            }
+
+            .container {
+                padding: 35px 24px;
+            }
+
+            .section {
+                padding: 22px;
+            }
+        }
+
+        /* Mobile phone styles (< 768px) */
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+
+            .header {
+                padding: 18px 14px;
+            }
+
+            .header-title {
+                font-size: 1.1em;
+            }
+
+            .back-btn {
+                font-size: 0.9em;
+                padding: 7px 11px;
+            }
+
+            .header-spacer {
+                width: 50px;
+            }
+
+            .container {
+                padding: 28px 14px;
+            }
+
+            .logo-image {
+                width: 100px;
+                height: 100px;
+                margin-bottom: 16px;
+            }
+
+            .intro-card {
+                padding: 20px;
+            }
+
+            .page-title {
+                font-size: 1.75em;
+            }
+
+            .page-subtitle {
+                font-size: 1em;
+            }
+
+            .last-updated {
+                padding: 14px 18px;
+                font-size: 0.9em;
+            }
+
+            .section {
+                padding: 20px;
+                margin-bottom: 16px;
+            }
+
+            .section h2 {
+                font-size: 1.25em;
+                margin-bottom: 14px;
+            }
+
+            .section p {
+                font-size: 0.95em;
+                margin-bottom: 12px;
+            }
+
+            .section li {
+                font-size: 0.95em;
+            }
+
+            .footer {
+                padding: 24px 20px;
+            }
+
+            .footer p {
+                font-size: 0.85em;
+            }
+        }
+
+        /* Small mobile phones (< 480px) */
+        @media (max-width: 480px) {
+            body {
+                padding: 8px;
+            }
+
+            .header {
+                padding: 16px 12px;
+            }
+
+            .header-title {
+                font-size: 1em;
+            }
+
+            .back-btn {
+                font-size: 0.85em;
+                padding: 6px 10px;
+            }
+
+            .container {
+                padding: 24px 12px;
+            }
+
+            .logo-image {
+                width: 80px;
+                height: 80px;
+            }
+
+            .intro-card {
+                padding: 18px;
+            }
+
+            .page-title {
+                font-size: 1.5em;
+            }
+
+            .section {
+                padding: 18px;
+            }
+
+            .section h2 {
+                font-size: 1.15em;
+            }
+
+            .section p,
+            .section li {
+                font-size: 0.9em;
+            }
+
+            .footer {
+                padding: 20px 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-content">
+            <a href="index.html" class="back-btn">← Back</a>
+            <h1 class="header-title">Privacy Policy</h1>
+            <div class="header-spacer"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="intro-card">
+            <img src="Webview_Nova_Logo_Pro.png" alt="WebView Nova Pro Logo" class="logo-image">
+            <h1 class="page-title">Privacy Policy</h1>
+            <p class="page-subtitle">WebView Nova<span class="pro-badge">PRO</span></p>
+        </div>
+
+        <div class="last-updated">
+            <strong>Last Updated:</strong> December 2025
+        </div>
+
+        <div class="section">
+            <h2>1. Information We Collect</h2>
+            <p>WebView Nova Pro is designed with privacy as a core principle. The app stores all your data locally on your device, including:</p>
+            <ul>
+                <li>Website URLs and configurations</li>
+                <li>Custom layouts and visual settings (padding, gap, border radius, backgrounds)</li>
+                <li>Saved profiles with your configurations</li>
+                <li>Theme preferences (dark/light mode)</li>
+                <li>Remote Control and Dev Dashboard settings</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>2. Data Storage</h2>
+            <p>All data is stored locally on your device using AsyncStorage. We do not collect, transmit, or store any of your data on external servers. Your URLs, profiles, layouts, and all configurations remain entirely under your control on your device.</p>
+        </div>
+
+        <div class="section">
+            <h2>3. Local Network Communication</h2>
+            <p>WebView Nova Pro includes features that communicate over your local WiFi network:</p>
+            <ul>
+                <li><strong>Remote Control System:</strong> Uses TCP sockets to communicate between Master and Slave devices on your local network. No data leaves your local network.</li>
+                <li><strong>Dev Dashboard:</strong> Runs a local HTTP server on your device, accessible only from devices on the same WiFi network. All code injection and debugging happens locally.</li>
+            </ul>
+            <p>These features require your device's local IP address to function. This information is only used for local network communication and is never transmitted to external servers.</p>
+        </div>
+
+        <div class="section">
+            <h2>4. Third-Party Websites</h2>
+            <p>When you browse websites through WebView Nova Pro, those websites may have their own privacy policies and may collect data according to their terms. We recommend reviewing the privacy policies of websites you visit. WebView Nova Pro does not access or monitor the content of websites you browse beyond what is necessary for the Dev Dashboard features you explicitly use.</p>
+        </div>
+
+        <div class="section">
+            <h2>5. CSS and JavaScript Injection</h2>
+            <p>The Dev Dashboard allows you to inject CSS and JavaScript into websites you view. This is a developer feature intended for testing and customization. All injected code:</p>
+            <ul>
+                <li>Is stored locally on your device</li>
+                <li>Is only applied to websites you explicitly target</li>
+                <li>Does not modify the actual websites - changes are temporary and only visible on your device</li>
+                <li>Is your responsibility to use appropriately</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>6. Permissions</h2>
+            <p>The app requires internet access to load websites and local network access for Remote Control and Dev Dashboard features. WebView Nova Pro does not access your:</p>
+            <ul>
+                <li>Camera or microphone</li>
+                <li>Contacts or calendar</li>
+                <li>Location or GPS</li>
+                <li>Files or media storage (except app data)</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>7. No Advertising</h2>
+            <p>WebView Nova Pro is an ad-free application. We do not display advertisements, and we do not share any data with advertising networks. Your browsing experience remains private and uninterrupted.</p>
+        </div>
+
+        <div class="section">
+            <h2>8. Children's Privacy</h2>
+            <p>WebView Nova Pro does not knowingly collect personal information from children under 13 years of age. The app is designed for general audiences with developer features intended for adult users.</p>
+        </div>
+
+        <div class="section">
+            <h2>9. Data Security</h2>
+            <p>While all data is stored locally on your device, we recommend:</p>
+            <ul>
+                <li>Using device security features (lock screen, password protection)</li>
+                <li>Keeping your device's operating system updated</li>
+                <li>Being cautious when browsing untrusted websites</li>
+                <li>Using the Remote Control and Dev Dashboard features only on trusted networks</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>10. Changes to Privacy Policy</h2>
+            <p>We may update this privacy policy from time to time to reflect changes in our practices or for legal, operational, or regulatory reasons. Changes will be reflected in the app and on this page with an updated "Last Updated" date.</p>
+        </div>
+
+        <div class="section">
+            <h2>11. Your Rights</h2>
+            <p>Since all data is stored locally on your device:</p>
+            <ul>
+                <li>You have full control over your data</li>
+                <li>You can delete all app data by uninstalling the app</li>
+                <li>You can delete specific profiles or configurations within the app</li>
+                <li>You can clear browsing data using the app's refresh features</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>12. Contact Us</h2>
+            <p>If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:</p>
+            <p><a href="mailto:ahmedd.chebbi@gmail.com">ahmedd.chebbi@gmail.com</a></p>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 WebView Nova Pro. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="terms-of-service.html">Terms of Service</a>
+                <span style="color: rgba(255, 255, 255, 0.3);">|</span>
+                <a href="index.html">Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
